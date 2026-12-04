@@ -1,3 +1,3 @@
-**ELIMINIZE: LIVE** is a turn-based tactics game for 2 to 6 players, in the browser. Free to play, in development.
+**ELIMINIZE: LIVE** is a turn-based tactics game in the browser: play the AI, or up to 6 players on one device. Free to play, in development.
 
 [eliminize.live](https://eliminize.live/)
